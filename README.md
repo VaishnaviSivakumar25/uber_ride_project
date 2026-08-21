@@ -153,6 +153,4 @@ This project demonstrates how raw ride data can be transformed into actionable i
 
 ---
 
-## 📎 Author
 
-**Vaishnavi Sivakumar**
